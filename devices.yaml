@@ -1,0 +1,11 @@
+
+settings:
+  timeout: 5           
+  delay_between: 2     
+
+
+devices:
+  - type: "moxa"
+    ip: "172.30.0.22"
+    login: ""          
+    password: "moxa"
